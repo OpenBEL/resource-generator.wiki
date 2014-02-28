@@ -25,7 +25,7 @@ To add a namespace dataset in this format to your resource-generator pipeline, t
  * In [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py):
   * initialize data object
 `my_data = StandardCustomData(name='my-namespace-name', prefix='my-prefix')`
-  * configure dataset by adding to the baseline_data. baseline_data is an ordered dictionary mapping data file names to a tuple containing [1] file location, [2] the file parser (in [parsers.py](https://github.com/OpenBEL/resource-generator/blob/master/parsers.py), and [3] the data object to store the parsed data.
+  * configure dataset by adding to baseline_data. baseline_data is an ordered dictionary containing information for all of the data files used by [gp_baseline.py](https://github.com/OpenBEL/resource-generator/blob/master/gp_baseline.py). baseline_data maps data file names to a tuple containing [1] file location, [2] the file parser (in [parsers.py](https://github.com/OpenBEL/resource-generator/blob/master/parsers.py), and [3] the data object to store the parsed data.
 `baseline_data['my_file_name'] = ('file_location', parsers.NamespaceParser, my_data)`
     
 
