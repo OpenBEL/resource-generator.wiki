@@ -30,8 +30,22 @@ To add a namespace dataset in this format to your resource-generator pipeline, t
  * Create header [templates](https://github.com/OpenBEL/resource-generator/tree/master/templates) for .belns and .beleq files
   * These are optional for running the pipeline, but will need to be added manually to your .belns and .beleq files to run current versions of the framework.
   * Add to [templates](https://github.com/OpenBEL/resource-generator/tree/master/templates) and name as follows:
-   * my-namespace-name.belns
-   * my-namespace-name.beleq
+    * my-namespace-name.belns
+    * my-namespace-name.beleq
+
+### If you desire .belns and .beleq files for IDs as well as labels
+ 1. Add to [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py) after your dataset initialization:
+`my_data.ids = True`
+ 2. Create templates my-namespace-name-ids.belns and my-namespace-name-ids.beleq
+
+### If you desire to create equivalences to an existing BEL namespace using XREFS in your dataset
+Note - the default is to generate .beleq files with a new UUID for each value in your namespace.
+ 1. Confirm that the root namespace is included in the equiv_root_data list (add if necessary). Any namespace that you are equivalencing to must generate .beleq files prior to your namespace.
+ 2. add to [equiv.py](https://github.com/OpenBEL/resource-generator/blob/master/equiv.py) equiv function:
+`elif str(d) == 'my':
+    resolve_xrefs(d, 'chebi', 'chebi_id_eq', verbose)`
+  Where 'chebi' is the prefix of the xref data, and chebi_id_eq is an equivalence dictionary created within the equiv module.
+
  
     
 
