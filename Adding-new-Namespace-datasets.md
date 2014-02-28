@@ -51,7 +51,7 @@ Note - the default is to generate .beleq files with a new UUID for each value in
  1. configure in [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py)
  2. write parser for [parsers.py](https://github.com/OpenBEL/resource-generator/blob/master/parsers.py)
  3. write dictionary format for parsed data object in [parsed.py](https://github.com/OpenBEL/resource-generator/blob/master/parsed.py)
- 4. create data object class in datasets inheriting from NamespaceDataSet (or format your parsed dictionary to use the StandardCustomData format)
+ 4. create data object class in [datasets.py](https://github.com/OpenBEL/resource-generator/blob/master/datasets.py) inheriting from NamespaceDataSet (or format your parsed dictionary to use the StandardCustomData format)
  5. add (if desired) handling of your dataset in [equiv.py](https://github.com/OpenBEL/resource-generator/blob/master/equiv.py)
  
     
