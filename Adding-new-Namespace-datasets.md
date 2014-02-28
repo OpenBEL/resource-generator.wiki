@@ -46,6 +46,13 @@ Note - the default is to generate .beleq files with a new UUID for each value in
     resolve_xrefs(d, 'chebi', 'chebi_id_eq', verbose)`
      (here, 'chebi' is the prefix of the xref data, and chebi_id_eq is an equivalence dictionary created within the equiv module.)
 
+### If you want to integrate data from a different format
+(This is a high-level overview)
+ 1. configure in [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py)
+ 2. write parser for [parsers.py](https://github.com/OpenBEL/resource-generator/blob/master/parsers.py)
+ 3. write dictionary format for parsed data object in [parsed.py](https://github.com/OpenBEL/resource-generator/blob/master/parsed.py)
+ 4. create data object class in datasets inheriting from NamespaceDataSet (or format your parsed dictionary to use the StandardCustomData format)
+ 5. add (if desired) handling of your dataset in equiv
  
     
 
