@@ -44,7 +44,7 @@ Note - the default is to generate .beleq files with a new UUID for each value in
  2. add to [equiv.py](https://github.com/OpenBEL/resource-generator/blob/master/equiv.py) equiv function:
 `elif str(d) == 'my':
     resolve_xrefs(d, 'chebi', 'chebi_id_eq', verbose)`
-  Where 'chebi' is the prefix of the xref data, and chebi_id_eq is an equivalence dictionary created within the equiv module.
+     (here, 'chebi' is the prefix of the xref data, and chebi_id_eq is an equivalence dictionary created within the equiv module.)
 
  
     
