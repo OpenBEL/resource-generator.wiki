@@ -1,6 +1,6 @@
 ## File format
 A 'standard' format is available to use for adding new namespaces to the resource-generation pipeline. This format is a tab-delimited text file with the following columns:
- 1. **ID** - _a unique identifier for the namespace value **required**
+ 1. **ID** - a unique identifier for the namespace value **required**
  2. **ALTIDS** - any alternative ids
  3. **LABEL** - the preferred label for the namespace value **required** 
  4. **SYNONYM** - alternative labels, pipe-delimited
@@ -46,7 +46,7 @@ Note - the default is to generate .beleq files with a new UUID for each value in
     resolve_xrefs(d, 'chebi', 'chebi_id_eq', verbose)`
      (here, 'chebi' is the prefix of the xref data, and chebi_id_eq is an equivalence dictionary created within the equiv module.)
 
-### Add data set in your own format
+### If you need to add a namespace data set in your own format
 (This is a high-level overview)
  1. configure in [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py)
  2. write parser for [parsers.py](https://github.com/OpenBEL/resource-generator/blob/master/parsers.py)
