@@ -1,4 +1,5 @@
-A 'standard' format is available to use for adding new namespaces to the resource-generation pipeline. This format uses the following columns:
+## File format
+A 'standard' format is available to use for adding new namespaces to the resource-generation pipeline. This format is a tab-delimited text file with the following columns:
  1. **ID** - _a unique identifier for the namespace value **required**
  2. **ALTIDS** - any alternative ids
  3. **LABEL** - the preferred label for the namespace value **required** 
@@ -10,13 +11,23 @@ A 'standard' format is available to use for adding new namespaces to the resourc
  9. **OBSOLETE** - flag obsolete values with '1'
  10. **PARENTS** - any parent terms, valid for _ID isA PARENT_
  11. **CHILDREN** - any child terms, valid for _CHILD isA ID_
+General information can be included at the top of the file, but must be preceded with a '#'.
 
-
+### Example data
 Examples of namespace data in this format can be found for the following namespaces:
  1. [SFAM](https://github.com/OpenBEL/resource-generator/blob/master/datasets/selventa-protein-families.txt) - Selventa protein families 
  2. [SCHEM](https://github.com/OpenBEL/resource-generator/blob/master/datasets/selventa-legacy-chemical-names.txt) - Selventa legacy chemical names
  3. [SCOMP](https://github.com/OpenBEL/resource-generator/blob/master/datasets/selventa-named-complexes.txt) - Selventa named complexes
  4. [SDIS](https://github.com/OpenBEL/resource-generator/blob/master/datasets/selventa-legacy-diseases.txt) - Selventa legacy diseases
+
+## Integration into resource-generator pipeline
+To add a namespace dataset in this format to your resource-generator pipeline, the following steps are required:
+ * In [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py):
+* * initialize data object
+`my_data = StandardCustomData(name='my-namespace-name', prefix='my-prefix')`
+    
+
+
 
 
 
