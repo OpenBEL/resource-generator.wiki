@@ -24,7 +24,7 @@ Examples of namespace data in this format can be found for the following namespa
 To add a namespace dataset in this format to your resource-generator pipeline, the following steps are required:
  * Add to [configuration.py](https://github.com/OpenBEL/resource-generator/blob/master/configuration.py):
   * initialize data object (NOTE - the data object is expected to be named using the prefix for your namespace, followed by "\_data" )
-`my_data = StandardCustomData(name='my-namespace-name', prefix='my')`
+`my_data = StandardCustomData(name='my-namespace-name', prefix='my', domain=['my-namespace-domain'])`
   * configure dataset by adding to baseline_data. baseline_data is an ordered dictionary containing information for all of the data files used by [gp_baseline.py](https://github.com/OpenBEL/resource-generator/blob/master/gp_baseline.py). baseline_data maps data file names to a tuple containing [1] file location, [2] the file parser (in [parsers.py](https://github.com/OpenBEL/resource-generator/blob/master/parsers.py), and [3] the data object to store the parsed data.
 `baseline_data['my_file_name'] = ('file_location', parsers.NamespaceParser, my_data)`
  * Create header [templates](https://github.com/OpenBEL/resource-generator/tree/master/templates) for .belns and .beleq files
