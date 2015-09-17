@@ -9,7 +9,8 @@ This page contains information about the dataset objects defined in [datasets.py
 * **OrthologyDataSet**
   * contains orthology relationship data
   * parent class - DataSet
-  * *get_orthologs*(term_id) - returns set of orthologs associated with term_id
+  * methods
+    * *get_orthologs*(term_id) - returns set of orthologs associated with term_id
 * **NamespaceDataSet**
   * contains data for BEL Namespaces and Annotations including ids, terms, synonyms, and equivalences
   * parent class - DataSet
