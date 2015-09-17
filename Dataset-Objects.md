@@ -16,6 +16,6 @@ This page contains information about the dataset objects defined in [datasets.py
   * parent class - DataSet
   * methods
     * *get_label*(term_id) - returns the value to be used as the preferred label for an associated term_id
-    * *get_name_(term_id) - returns the term name to use as a title (or None)
-    * *get_species(term_id) - returns species associated with a term_id as NCBI tax ID, or None as applicable
+    * *get_name*(term_id) - returns the term name to use as a title (or None)
+    * *get_species*(term_id) - returns species associated with a term_id as NCBI tax ID, or None as applicable
  
