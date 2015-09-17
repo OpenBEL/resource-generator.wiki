@@ -2,7 +2,7 @@ This page contains information about the dataset objects defined in [datasets.py
 
 classes:
 * DataSet
-* * contains any data relevant to the BEL Namespace and Annotation resource generator pipeline 
+** contains any data relevant to the BEL Namespace and Annotation resource generator pipeline 
 * OrthologyDataSet
 * * contains orthology relationship data
 **parent class - DataSet
