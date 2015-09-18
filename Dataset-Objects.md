@@ -3,14 +3,22 @@ This page contains information about the dataset objects defined in [datasets.py
 **classes**:
 * **DataSet**
   * contains any data relevant to the BEL Namespace and Annotation resource generator pipeline
-  * attributes: _none_
-  * methods
+  * attributes:  
+    * *prefix* - prefix for data set
+    * *dictionary* - dictionary containing data, built in [parsed](https://github.com/OpenBEL/resource-generator/blob/master/parsed.py) module
+  * methods:
     * *get_values* - returns all non-obsolete values used as keys in the data dictionary
     * *\__str__* - returns identifying string for data object 
 * **NamespaceDataSet**
   * contains data for BEL Namespaces and Annotations including ids, terms, synonyms, and equivalences
   * parent class - DataSet
-  * methods
+  * attributes (in addition to parent class attributes): 
+    * *name* - name for namespace (can be same as prefix)
+    * *ids* - flag to produce .belns file with ids, default=False
+    * *labels* - flag to produce .belns file with preferred labels, default=True
+    * *ENC* - 
+    * *scheme_type* - list containing 'ns' (namespace) and/or 'anno' (annotation) to indicate if data is used to build namespace and/or annotation files, default=['ns']
+  * methods (in addition to parent class methods):
     * *get_label(term_id)* - returns the value to be used as the preferred label for an associated term_id
     * *get_name(term_id)* - returns the term name to use as a title (or None)
     * *get_xrefs(term_id)* - returns equivalences for the term_id to other namespaces, in the case where the data set object is the source information. Returned as set of terms expressed as PREFIX:ID
