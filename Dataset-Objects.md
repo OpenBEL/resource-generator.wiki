@@ -16,7 +16,7 @@ This page contains information about the dataset objects defined in [datasets.py
     * *name* - name for namespace (can be same as prefix)
     * *ids* - flag to produce .belns file with ids, default=False
     * *labels* - flag to produce .belns file with preferred labels, default=True
-    * *ENC* - 
+    * *domain* - list containing domain(s) of term in the namespace (e.g., "chemical", "gene and gene product"), default = ['other']
     * *scheme_type* - list containing 'ns' (namespace) and/or 'anno' (annotation) to indicate if data is used to build namespace and/or annotation files, default=['ns']
   * methods (in addition to parent class methods):
     * *get_label(term_id)* - returns the value to be used as the preferred label for an associated term_id
