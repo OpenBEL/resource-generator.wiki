@@ -3,14 +3,10 @@ This page contains information about the dataset objects defined in [datasets.py
 **classes**:
 * **DataSet**
   * contains any data relevant to the BEL Namespace and Annotation resource generator pipeline
+  * attributes: _none_
   * methods
     * *get_values* - returns all non-obsolete values used as keys in the data dictionary
     * *\__str__* - returns identifying string for data object 
-* **OrthologyDataSet**
-  * contains orthology relationship data
-  * parent class - DataSet
-  * methods
-    * *get_orthologs*(term_id) - returns set of orthologs associated with term_id
 * **NamespaceDataSet**
   * contains data for BEL Namespaces and Annotations including ids, terms, synonyms, and equivalences
   * parent class - DataSet
@@ -33,4 +29,9 @@ This page contains information about the dataset objects defined in [datasets.py
   * methods:
     * *get_id_update(term_id)* - returns updated value for a given term, "withdrawn", or None (if no replacement information)
     * *get_obsolete_ids* - returns dictionary with all obsolete ids and current value
+* **OrthologyDataSet**
+  * contains orthology relationship data
+  * parent class - DataSet
+  * methods
+    * *get_orthologs*(term_id) - returns set of orthologs associated with term_id
  
