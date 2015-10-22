@@ -14,6 +14,9 @@ This version of the resource generator pipeline is focused on using RDF extensiv
 * Data Parsers will be distributable components that can be added/removed/enabled/disabled
 * Data Parsers will incorporate following components
 ** configuration
+*** allow registry of remote code for parsers or for pre-processed RDF
+*** allow enabling/disabling parsers (via tags?)
+*** make it easy to test new additional datasets (e.g. run single parser against pre-generated data)
 ** optional: data freshness check (has data changed since last run?)
 ** data access and localization
 ** data parsing into RDF 
