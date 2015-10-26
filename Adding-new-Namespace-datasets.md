@@ -11,6 +11,7 @@ A 'standard' format is available to use for adding new namespaces to the resourc
  9. **OBSOLETE** - flag obsolete values with '1'
  10. **PARENTS** - any parent terms, valid for _ID isA PARENT_
  11. **CHILDREN** - any child terms, valid for _CHILD isA ID_
+
 General information can be included at the top of the file, but must be preceded with a '#'.
 
 ### Example data
